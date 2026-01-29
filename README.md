@@ -7,7 +7,7 @@ This repository documents a solution for a persistent Wi-Fi **RFKill hard block*
 
 ---
 
-## Environment
+## Environment (Personal setup)
 - **Device:** Dell Latitude E6430  
 - **CPU:** Intel Core i7 (3rd Gen)  
 - **RAM:** 16 GB  
